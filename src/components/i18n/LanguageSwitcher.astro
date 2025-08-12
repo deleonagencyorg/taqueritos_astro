@@ -1,20 +1,25 @@
 ---
 import type { Locale } from '../../i18n/i18n';
+import type { HeaderColorConfig } from '../../config/headerColors';
 
 const { pathname } = Astro.url;
 const currentPath = pathname;
 
 export interface Props {
   activeLocale: Locale;
+  headerColorConfig?: HeaderColorConfig;
 }
-const { activeLocale } = Astro.props;
+const { activeLocale, headerColorConfig } = Astro.props;
 
 // Mapeo de rutas equivalentes entre idiomas
 const routeTranslations = {
   'recetas': 'recipes',
   'productos': 'products',
   'noticias': 'news',
-  'contacto': 'contact'
+  'contacto': 'contact',
+  'marcas': 'brands',
+  'nosotros': 'about-us',
+  'blog': 'blog'
   // Agregar más rutas según sea necesario
 };
 
@@ -25,7 +30,11 @@ const currentRoute = pathParts.slice(1).join('/');
 
 // Función para obtener la ruta traducida
 const getTranslatedPath = (targetLocale: Locale) => {
-  if (currentRoute === '') return `/${targetLocale}`;
+  const pathParts = currentPath.split('/').filter(Boolean);
+  const currentRoute = pathParts.slice(1).join('/');
+  
+  // Para la ruta raíz (/es o /en)
+  if (pathParts.length <= 1) return `/${targetLocale}`;
   
   // Si estamos en una ruta mapeada, traducirla
   const translatedRoute = Object.entries(routeTranslations).reduce(
@@ -46,22 +55,37 @@ const getTranslatedPath = (targetLocale: Locale) => {
 
 const esUrl = activeLocale === 'es' ? currentPath : getTranslatedPath('es');
 const enUrl = activeLocale === 'en' ? currentPath : getTranslatedPath('en');
+
+// Usar colores por defecto si no se proporciona configuración
+const textColor = headerColorConfig?.textColor || 'text-white';
+const hoverTextColor = headerColorConfig?.hoverTextColor || 'hover:text-yellow-300';
 ---
 
-<div class="language-switcher flex items-center space-x-2">
-  <a href={esUrl} class={`language-link flex items-center ${activeLocale === 'es' ? 'font-bold text-yellow-500' : 'text-white hover:text-yellow-300'}`} title="Español">
-    <span class="flag-icon mr-1">
-      🇭🇳
-    </span>
-    <span class="text-white">ES</span>
-  </a>
-  <span class="divider text-gray-400">|</span>
-  <a href={enUrl} class={`language-link flex items-center ${activeLocale === 'en' ? 'font-bold text-yellow-500' : 'text-white hover:text-yellow-300'}`} title="English">
-    <span class="flag-icon mr-1">
-      🇺🇸
-    </span>
-    <span class="text-white">EN</span>
-  </a>
+<div class="language-switcher flex flex-col md:flex-row items-center space-y-2 md:space-y-0 md:space-x-2">
+  <div class="flex items-center space-x-2">
+    <a href={esUrl} class={`language-link flex items-center ${activeLocale === 'es' ? 'font-bold text-yellow-500' : `${textColor} ${hoverTextColor}`}`} title="Español" data-lang="es">
+      <span class="flag-icon mr-1">
+        🇭🇳
+      </span>
+      <span class={textColor}>ES</span>
+    </a>
+    <span class="divider text-gray-400">|</span>
+    <a href={enUrl} class={`language-link flex items-center ${activeLocale === 'en' ? 'font-bold text-yellow-500' : `${textColor} ${hoverTextColor}`}`} title="English" data-lang="en">
+      <span class="flag-icon mr-1">
+        🇺🇸
+      </span>
+      <span class={textColor}>EN</span>
+    </a>
+  </div>
+  
+  {activeLocale === 'es' && (
+     <div class="mt-2 md:mt-0 md:ml-2 md:flex md:items-center">
+      <span class="hidden md:inline divider text-gray-400">|</span>
+      <a href="/es/yummiesone" class={`language-link flex items-center md:ml-2 ${currentPath.includes('/yummiesone') ? ' text-quinary bg-secondary' : 'text-primary hover:bg-secondary'}`} title="Yummies One">
+        <span class={currentPath.includes('/yummiesone') ? 'bg-quinary rounded-md  px-2 py-1 text-primary' : 'text-primary'}>Yummies One</span>
+      </a>
+    </div>
+  )}
 </div>
 
 <style>

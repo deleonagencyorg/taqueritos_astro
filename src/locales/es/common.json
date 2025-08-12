@@ -2,7 +2,7 @@
   "meta": {
     "home": {
       "title": "Inicio",
-      "description": "Viví tus momentos más salvajes y disfrutá la experiencia de sabor intenso que te ofrecen Taqueritos. Hacé clic para conocer más sobre nuestros eventos."
+      "description": "Snacks Yummies, la marca líder de snacks en Centroamérica. Disfruta de la calidad y el sabor inigualable de nuestros productos. ¡Conoce más aquí!"
     },
     "contact": {
       "title": "Contacto",
@@ -19,26 +19,44 @@
     "products": {
       "title": "Productos",
       "description": "Descubre nuestra línea completa de productos Taqueritos. Sabor auténtico para toda la familia."
+    },
+    "brands": {
+      "title": "Marcas",
+      "description": "Explora nuestra familia de marcas. Cada una con su propio sabor y personalidad única."
+    },
+    "about_us": {
+      "title": "Nosotros",
+      "description": "Conoce más sobre Snacks Yummies, nuestra historia, misión y valores que nos definen como empresa líder en snacks."
+    },
+    "yummiesone": {
+      "title": "Yummies One",
+      "description": "Descubre Yummies One, nuestra nueva plataforma exclusiva para los verdaderos amantes de los snacks."
     }
   },
   "social_media": {
     "facebook": {
       "name": "Facebook",
-      "url": "https://www.facebook.com/taqueritoslatam/",
-      "alt": "Facebook de Taqueritos",
-      "iconUrl": "https://snack.yummiespromociones.com/taqueritos/icons8-facebook.svg"
+      "url": "https://www.facebook.com/SnacksYummies",
+      "alt": "Facebook de Snacks Yummies",
+      "iconUrl": "https://snack.yummiespromociones.com/snacksyummies/facebook.svg"
     },
     "instagram": {
       "name": "Instagram",
-      "url": "https://www.instagram.com/taqueritoslatam/",
+      "url": "https://www.instagram.com/snacksyummies/",
       "alt": "Instagram de Taqueritos",
-      "iconUrl": "https://snack.yummiespromociones.com/taqueritos/icons8-instagram.svg"
+      "iconUrl": "https://snack.yummiespromociones.com/snacksyummies/instagram.svg"
     },
     "tiktok": {
       "name": "TikTok",
-      "url": "https://www.tiktok.com/@taqueritoslatam",
+      "url": "https://www.tiktok.com/@snacksyummies",
       "alt": "TikTok de Taqueritos",
-      "iconUrl": "https://snack.yummiespromociones.com/taqueritos/icons8-tiktok.svg"
+        "iconUrl": "https://snack.yummiespromociones.com/snacksyummies/tiktok.svg"
+    },
+    "x": {
+      "name": "X",
+      "url": "https://x.com/SnacksYummies",
+      "alt": "X de Snacks Yummies",
+      "iconUrl": "https://snack.yummiespromociones.com/snacksyummies/x.svg"
     }
   },
   "cookie_consent": {
@@ -51,61 +69,45 @@
   "assets": {
     "logo": "/images/es/logo.svg",
     "hero": "/images/es/hero.jpg",
+    "slidermask": "https://snack.yummiespromociones.com/snacksyummies/BGHeader_1_.webp",
+    "slidermaskmobile": "https://snack.yummiespromociones.com/snacksyummies/bg-front-mobile_1_.webp",
     "slider": [
       {
         "id": "slide1",
-        "desktop": "https://snack.yummiespromociones.com/taqueritos/TAQUERITOS-BANNER-1.webp",
-        "mobile": "https://snack.yummiespromociones.com/taqueritos/TAQUERITOS-BANNER-1.webp",
-        "alt": "",
+        "desktop": "https://snack.yummiespromociones.com/SnacksyummiesAssets/superman.webp",
+        "mobile": "https://snack.yummiespromociones.com/SnacksyummiesAssets/superman-m.webp",
+        "alt": "Superman",
         "title": "",
         "description": "",
-        "link": "https://forms.zohopublic.com/dinantco/form/DescubretuDragonconTaqueritos/formperma/Cpf9QG1k_WPbqGocmfun4bRxMaCfVhpAuz5sQiGv4cI"
+        "link": "http://www.yummiessuperman.com/?utm_source=WebYummies&utm_medium=WebYummies&utm_campaign=WebYummies&utm_id=WebYummies"
+      },
+      {
+        "id": "slide2",
+        "desktop": "https://snack.yummiespromociones.com/SnacksyummiesAssets/ranchitas.webp",
+        "mobile": "https://snack.yummiespromociones.com/SnacksyummiesAssets/ranchitas-m.webp",
+        "alt": "Ranchitas Buffalo Ranch",
+        "title": "",
+        "description": "",
+        "link": "https://ranchitas.com"
       },
 
       {
-        "id": "slide4",
-        "desktop": "https://snack.yummiespromociones.com/taqueritos/Banner-taqueritos-2.webp",
-        "mobile": "https://snack.yummiespromociones.com/taqueritos/Banner-taqueritos-2.webp",
-        "alt": "",
-        "title": "",
-        "description": "",
-        "link": "https://taqueritos.com/producto/taqueritos-dragon-de-fuego/"
-      },
-      {
         "id": "slide3",
-        "desktop": "https://snack.yummiespromociones.com/taqueritos/banner-home-3.webp",
-        "mobile": "https://snack.yummiespromociones.com/taqueritos/banner-home-3.webp",
-        "alt": "",
+        "desktop": "https://snack.yummiespromociones.com/SnacksyummiesAssets/taqueritos.webp",
+        "mobile": "https://snack.yummiespromociones.com/SnacksyummiesAssets/taqueritos-m.webp",
+        "alt": "Taqueritos",
         "title": "",
         "description": "",
-        "link": "https://www.amazon.com/stores/page/7964A27A-5177-44C3-AAEC-6DA181502081?ingress=3"
+        "link": "https://taqueritos.com"
       },
       {
-        "id": "slide33",
-        "desktop": "https://snack.yummiespromociones.com/taqueritos/banner_home_taqueritos-4.webp",
-        "mobile": "https://snack.yummiespromociones.com/taqueritos/banner_home_taqueritos-4.webp",
-        "alt": "Ofertas Especiales",
+        "id": "slide4",
+        "desktop": "https://snack.yummiespromociones.com/SnacksyummiesAssets/zambos.webp",
+        "mobile": "https://snack.yummiespromociones.com/SnacksyummiesAssets/zambos-m.webp",
+        "alt": "Zambos",
         "title": "",
         "description": "",
-        "link": "https://www.amazon.com/stores/page/7964A27A-5177-44C3-AAEC-6DA181502081?ingress=3"
-      },
-      {
-        "id": "slide5",
-        "desktop": "https://snack.yummiespromociones.com/taqueritos/banner_chile_toreado_en.webp",
-        "mobile": "https://snack.yummiespromociones.com/taqueritos/banner_chile_toreado_en.webp",
-        "alt": "",
-        "title": "",
-        "description": "",
-        "link": "/es/productos/chile-toreado"
-      },
-      {
-        "id": "slide6",
-        "desktop": "https://snack.yummiespromociones.com/taqueritos/Banner_Queso_Fusion-6.webp",
-        "mobile": "https://snack.yummiespromociones.com/taqueritos/Banner_Queso_Fusion-6.webp",
-        "alt": "",
-        "title": "",
-        "description": "",
-        "link": "/es/productos/taqueritos-queso-fusion"
+        "link": "https://www.zambos.com"
       }
     ],
     "products": [
@@ -128,87 +130,86 @@
     "explore": "Explorar"
   },
   "menu_items": [
-
     {
-      "id": "products",
-      "text": "Productos",
-      "href": "#",
-      "submenu": [
-        {
-          "id": "taqueritoschiletoreado",
-          "text": "Taqueritos Chile Toreado",
-          "href": "/es/productos/taqueritos-chile-toreado"
-        },
-        {
-          "id": "taqueritosquesofusion",
-          "text": "Taqueritos Queso Fusion",
-          "href": "/es/productos/taqueritos-queso-fusion"
-        },
-        {
-          "id": "taqueritosdragondehielo",
-          "text": "Taqueritos Dragon de Hielo",
-          "href": "/es/productos/taqueritos-dragon-de-hielo"
-        },
-        {
-          "id": "taqueritosdragondelfuego",
-          "text": "Taqueritos Dragon de Fuego",
-          "href": "/es/productos/taqueritos-dragon-de-fuego"
-        }
-      ]
+      "text": "Superman",
+      "href": "https://www.yummiessuperman.com/?utm_source=WebYummies&utm_medium=WebYummies&utm_campaign=WebYummies&utm_id=WebYummies",
+      "target": "_blank",
+      "special": true
     },
     {
-      "id": "recipes",
-      "text": "Recetas",
-      "href": "/es/recetas"
+      "id": "brands",
+      "text": "Marcas",
+      "href": "/es/marcas"
     },
     {
-      "id": "entertainment",
-      "text": "Entretenimiento",
-      "href": "#",
-      "submenu": [
-        {
-          "id": "music",
-          "text": "Música",
-          "href": "",
-          "submenu": [
-            {
-              "id": "nochegaming",
-              "text": "Noche Gaming",
-              "href": "https://open.spotify.com/playlist/1ol88nHjokvzBvWgCkBDi9?si=7f3173d8d90e49f5&nd=1"
-            },
-            {
-              "id": "palosintensos",
-              "text": "Pa Los Intensos",
-              "href": "https://open.spotify.com/playlist/0LkNti3jTDqdFODqfI6F3j?si=5adf77b78f744a6b&nd=1"
-            },
-            {
-              "id": "aexplorar",
-              "text": "A Explorar",
-              "href": "https://open.spotify.com/playlist/3EkdIhlaXStL5aYJPn0lmY?si=d00dc827295345c1&nd=1"
-            }
-          ]
-        },
-        {
-          "id": "podcast",
-          "text": "Podcast",
-         "href": "",
-          "submenu": [
-            {
-              "id": "compartetupasionbytaqueritos",
-              "text": "Comparte Tu Pasión por Taqueritos",
-              "href": "https://open.spotify.com/show/74U81Bi7EbCWN7AOtVvTaU?si=421241783ab142e4&nd=1"
-            }
-          ]
-        }
-      ]
+      "id": "blog",
+      "text": "Blog",
+      "href": "/es/blog"
+    },
+   
+    {
+      "id": "about_us",
+      "text": "Nosotros",
+      "href": "/es/nosotros"
     },
     {
       "id": "contact",
       "text": "Contacto",
-      "href": "https://www.snacksyummies.com/contacto/"
+      "href": "/es/contacto"
     }
   ],
+  "about_us": {
+    "title": "Nosotros",
+    "subtitle": "Conoce más sobre Snacks Yummies",
+    "content": [
+      "Snacks Yummies es la marca líder de snacks en Centroamérica, dedicada a ofrecer productos de la más alta calidad y sabor inigualable. Desde nuestros inicios, nos hemos comprometido con la innovación y excelencia en cada uno de nuestros productos.",
+      "Nuestra misión es crear momentos de felicidad a través de snacks deliciosos que unen a las personas. Creemos en la importancia de los pequeños momentos de disfrute que hacen la vida más sabrosa.",
+      "Con una amplia variedad de marcas reconocidas como Superman, Zambos, Taqueritos y Ranchitas, ofrecemos opciones para todos los gustos y ocasiones. Cada producto es elaborado con ingredientes cuidadosamente seleccionados y procesos que garantizan la mejor experiencia para nuestros consumidores.",
+      "En Snacks Yummies, también nos preocupamos por nuestra comunidad y el medio ambiente. Trabajamos constantemente en iniciativas sostenibles y programas de responsabilidad social que generan un impacto positivo en las comunidades donde operamos."
+    ]
+  },
   "home": {
+    "brands":{
+      "title":"Marcas"
+    },
+    "new_products":{
+      "tagtitle":"Nuevos",
+      "title":"Productos"
+    },
+    "preview_brand":{
+      "button":"Ver marca",
+      "title":"Nuestras marcas"
+    },
+    "newsletter":{
+      "placeholder":"tucorreo@email.com",
+      "buttonText":"Suscribirse"
+    },
+    "socialmedia":{
+      "title":"Síguenos",
+      "tagtitle":"en redes",
+      "description":"Síguenos en nuestras redes sociales - Snacks Yummies",
+      "newsletter":"Suscríbete a nuestro newsletter lleno de sabor",
+      "instagramLinks":[
+        {
+          "url":"https://www.instagram.com/reel/DLYiMsKtKon/?igsh=MXRza3ByZmlxbmtndw=="
+        },
+        {
+          "url":"https://www.instagram.com/reel/DLTEEQXvxkG/?igsh=MTQ4MzVkMnQxNWRrZA=="
+        },
+        {
+          "url":"https://www.instagram.com/reel/DKiDRYgtggB/?igsh=Ym9yNHdtbzJhczdi"
+        },
+        {
+          "url":"https://www.instagram.com/p/DKaTrbKRfmO/?igsh=bTIyMGd5Y3kxYzY0"
+        }
+      ]
+    },
+    "quiz":{
+      "title":"https://snack.yummiespromociones.com/snacksyummies/titlequiz.webp",
+      "description":"Descubre cómo hacer tus días más Yummies",
+      "button":"Hacer Quiz",
+      "urlButton":"/es/marcas"
+    },
     "spotify":{
      "listen_in_spotify":"https://snack.yummiespromociones.com/taqueritos/Listen-Lockup-Spanish-Horizontal-White-768x116.webp",
       "button_listen_now":"https://snack.yummiespromociones.com/taqueritos/botonspotify.webp"
@@ -219,7 +220,7 @@
       "hugo_app_icon":"https://snack.yummiespromociones.com/taqueritos/logohugo.webp",
       "ocho_app_icon":"https://snack.yummiespromociones.com/taqueritos/Logo_Ocho.webp"
     },
-    "title": "Taqueritos - Comida Auténtica",
+    "title": " Snacks Yummies -  Comida Auténtica",
     "subtitle": "Disfruta de los mejores tacos y platillos mexicanos",
     "cta_text": "Ver Menú",
     "cta_link": "menu",
@@ -234,13 +235,40 @@
     "testimonial1_text": "Los mejores tacos que he probado en mi vida. ¡Auténtico sabor mexicano!",
     "testimonial1_author": "Juan Pérez",
     "meta": {
-      "title": "Taqueritos - Participa y gana premios increíbles",
+      "title": " Snacks Yummies -  Participa y gana premios increíbles",
       "description": "Viví tus momentos más salvajes y disfrutá la experiencia de sabor intenso que te ofrecen Taqueritos. Hacé clic para conocer más sobre nuestros eventos."
     }
   },
   "footer": {
     "privacy_policy_text": "Política de Privacidad",
     "privacy_policy_url": "/es/politica-privacidad",
-    "copyright": "Taqueritos {year}. Todos los Derechos Reservados"
+    "copyright": "Yummies {year}. Todos los Derechos Reservados",
+    "address": "Barrio Morazán, Frente a Plantas Tropicales, Bulevar Suyapa, Tegucigalpa, Honduras",
+    "phone": "(504) 2275-3370",
+    "hours": "8:00 a.m. - 5:00 p.m.",
+    "newsletter_title": "Entérate de las noticias más crujientes con nuestro newsletter",
+    "newsletter_placeholder": "tucorreo@email.com",
+    "newsletter_button": "Suscribirse"
+  },
+  "messagetop":[
+    {
+      "id":"1",
+      "title":"😎​ ¡Bienvenidos a Snacks Yummies! Si se te antoja un snack, estás en el lugar correcto 🎉",
+      "link":""
+    },
+    {
+      "id":"2",
+      "title":"😎​ ¡Bienvenidos a Snacks Yummies! Si se te antoja un snack, estás en el lugar correcto 🎉",
+      "link":""
+    }
+  ],
+  "form_validation": {
+    "required": "Este campo es requerido",
+    "invalid_email": "Email inválido",
+    "password_min": "La contraseña debe tener al menos 8 caracteres",
+    "passwords_not_match": "Las contraseñas no coinciden"
+  },
+  "subscribe": {
+    "success": "¡Gracias por suscribirte!"
   }
 }
